@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-         Hello World! This is my first dockerized react app.V1
+         Hello World! This is my first dockerized react app.V2
         </p>
         <a
           className="App-link"
